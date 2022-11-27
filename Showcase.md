@@ -1,3 +1,5 @@
+Feel free to add your projects and applications using ruby.wasm 🫶
+
 ## IRB on CRuby on WebAssembly
 
 https://irb-wasm.vercel.app/
