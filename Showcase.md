@@ -1,4 +1,4 @@
-Feel free to add your projects and applications using ruby.wasm 🫶
+Feel free to add your projects and applications built with ruby.wasm 🫶
 
 ## IRB on CRuby on WebAssembly
 
