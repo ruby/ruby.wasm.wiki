@@ -27,3 +27,9 @@ https://rconv.ongaeshi.me
 https://mame.github.io/posting-puzzle/
 
 <img width="960" src="https://mame.github.io/posting-puzzle/ogp.png">
+
+## Mojibake repairer
+
+https://tmtms.net/mojibake.html
+
+![image](https://user-images.githubusercontent.com/48229/204143612-6597b75f-997c-49ef-b908-de05877f4ac5.png)
