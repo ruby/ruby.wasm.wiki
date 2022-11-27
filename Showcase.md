@@ -19,3 +19,9 @@ https://rconv.ongaeshi.me
 [Sample: Decimal to Hex and Binary Converter](https://rconv.ongaeshi.me/?q=CYUwZgBALg9g%2BgCxADzgIwJYDsAUWCuAtgJQBQEEADvlAM4QGHlU30BEADMmxANQNEAdLDi0cARgBsZCtToROaHv0bD4YgExkQWYKVIAlAMYwsAN0G0QUHFAxQANiABcCgCIgjGQgEMH0GAgACRQIH10IACFsHwAnAE82ABpmCjS00DAffAcoVwAWSUkOYghgQIAfEArmESRUTFwQbV1SIA)
 
 <img width="986" alt="Screen Shot 2022-09-27 at 18 12 19" src="https://user-images.githubusercontent.com/11702759/192485571-e4db8a4b-3cc5-444c-8139-63ce22f36426.png">
+
+## Posting Puzzle (A puzzle to stamp letters and send them to the mailbox)
+
+https://mame.github.io/posting-puzzle/
+
+<img width="960" src="https://mame.github.io/posting-puzzle/ogp.png">
