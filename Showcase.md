@@ -39,3 +39,9 @@ https://tmtms.net/mojibake.html
 https://ruby-puzzles-2022.cookpad.tech/
 
 ![image](https://user-images.githubusercontent.com/21557/204196932-ee623b04-9d6d-4a3f-bedc-f33d1f686d1e.png)
+
+## Batch code test system for competitive programmer
+
+https://nodai2hitc.github.io/batchcodetest/ruby_en.html
+
+![rubywasm3](https://user-images.githubusercontent.com/25577113/204254770-99da345f-ed63-41dd-9588-02253ee76971.png)
