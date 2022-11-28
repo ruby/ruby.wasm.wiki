@@ -33,3 +33,9 @@ https://mame.github.io/posting-puzzle/
 https://tmtms.net/mojibake.html
 
 ![image](https://user-images.githubusercontent.com/48229/204143612-6597b75f-997c-49ef-b908-de05877f4ac5.png)
+
+## Cookpad Code Puzzle 2022
+
+https://ruby-puzzles-2022.cookpad.tech/
+
+![image](https://user-images.githubusercontent.com/21557/204196932-ee623b04-9d6d-4a3f-bedc-f33d1f686d1e.png)
