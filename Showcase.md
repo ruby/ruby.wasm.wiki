@@ -45,3 +45,10 @@ https://ruby-puzzles-2022.cookpad.tech/
 https://nodai2hitc.github.io/batchcodetest/ruby_en.html
 
 ![rubywasm3](https://user-images.githubusercontent.com/25577113/204254770-99da345f-ed63-41dd-9588-02253ee76971.png)
+
+## Ruby on Browser
+
+https://rubyonbrowser.ongaeshi.me
+
+![image](https://user-images.githubusercontent.com/154418/204713229-1bc10985-0a05-4ed8-932f-3555e725da93.png)
+
