@@ -52,3 +52,8 @@ https://rubyonbrowser.ongaeshi.me
 
 ![image](https://user-images.githubusercontent.com/154418/204713229-1bc10985-0a05-4ed8-932f-3555e725da93.png)
 
+## Wordle Search (Word search for the Wordle)
+
+https://wordle-search.onrender.com/
+
+![image](https://user-images.githubusercontent.com/1079508/205654713-913d33e1-ff18-4980-8f3f-630b7527c405.png)
