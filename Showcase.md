@@ -57,3 +57,12 @@ https://rubyonbrowser.ongaeshi.me
 https://wordle-search.onrender.com/
 
 ![image](https://user-images.githubusercontent.com/1079508/205654713-913d33e1-ff18-4980-8f3f-630b7527c405.png)
+
+
+## Ruby Explorer
+
+https://hparker.xyz/ruby_explorer
+
+View and understand the bytecode Ruby generates
+
+![image](https://github.com/HParker/ruby_explorer_wasi/raw/main/screenshot.png)
