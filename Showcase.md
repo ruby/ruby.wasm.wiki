@@ -44,7 +44,7 @@ https://ruby-puzzles-2022.cookpad.tech/
 
 https://nodai2hitc.github.io/batchcodetest/ruby_en.html
 
-![rubywasm3](https://user-images.githubusercontent.com/25577113/204254770-99da345f-ed63-41dd-9588-02253ee76971.png)
+![image](https://user-images.githubusercontent.com/25577113/204254770-99da345f-ed63-41dd-9588-02253ee76971.png)
 
 ## Ruby on Browser
 
@@ -66,3 +66,14 @@ https://hparker.xyz/ruby_explorer
 View and understand the bytecode Ruby generates
 
 ![image](https://github.com/HParker/ruby_explorer_wasi/raw/main/screenshot.png)
+
+## OnBrowserJudge
+
+https://github.com/nodai2hITC/onbrowserjudge
+
+example: https://nodai2hitc.github.io/onbrowserjudge/examples/collatz_ruby_en.html
+
+Judge system that runs on the browser
+
+![image](https://user-images.githubusercontent.com/25577113/208875675-a7ea60c3-970f-435a-934a-547a59e9bd5a.png)
+
