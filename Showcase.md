@@ -2,7 +2,8 @@ Feel free to add your projects and applications built with ruby.wasm 🫶
 
 ## IRB on CRuby on WebAssembly
 
-https://irb-wasm.vercel.app/
+- Website: https://irb-wasm.vercel.app/
+- (Experimental) Reline + Xterm.js: https://irb-wasm.vercel.app/?FEATURE_XTERM_RELINE=1
 
 <img width="975" alt="Screen Shot 2022-09-11 at 14 46 56" src="https://user-images.githubusercontent.com/11702759/189514322-71dbf3c4-c847-4962-ab25-e8bbb3193891.png">
 
