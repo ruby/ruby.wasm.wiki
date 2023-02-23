@@ -78,3 +78,10 @@ Judge system that runs on the browser
 
 ![image](https://user-images.githubusercontent.com/25577113/208875675-a7ea60c3-970f-435a-934a-547a59e9bd5a.png)
 
+## MySQL Parameters
+
+https://mysql-params.tmtms.net/
+
+This page allows you to compare MySQL parameters between versions.
+
+![iruka-kurukuru](https://user-images.githubusercontent.com/48229/220972324-b0437540-4ca8-43fe-a87f-fb843d6c632a.png)
