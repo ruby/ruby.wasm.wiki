@@ -85,3 +85,10 @@ https://mysql-params.tmtms.net/
 This page allows you to compare MySQL parameters between versions.
 
 ![iruka-kurukuru](https://user-images.githubusercontent.com/48229/220972324-b0437540-4ca8-43fe-a87f-fb843d6c632a.png)
+
+## Judge number
+
+https://unagiootoro.github.io/judge-number/
+
+Run handwritten digit recognition with ruby-dnn and browser.
+![image](https://user-images.githubusercontent.com/37316218/227695633-812e0ffc-3ffb-47c2-a5cd-86a28492e170.png)
