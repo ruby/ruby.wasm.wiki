@@ -92,3 +92,13 @@ https://unagiootoro.github.io/judge-number/
 
 Run handwritten digit recognition with ruby-dnn and browser.
 ![image](https://user-images.githubusercontent.com/37316218/227695633-812e0ffc-3ffb-47c2-a5cd-86a28492e170.png)
+
+## Shooting Game
+
+https://rubykaigi2023.diggle.bar/
+
+source-code)
+
+https://github.com/diggle-jp/app_rubykaigi2023
+
+![shooting](https://github.com/ruby/ruby.wasm/assets/28900406/c770dc9d-3ae8-4c34-aa55-3f0f5d4b0a27)
