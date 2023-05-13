@@ -102,3 +102,17 @@ source-code)
 https://github.com/diggle-jp/app_rubykaigi2023
 
 ![shooting](https://github.com/ruby/ruby.wasm/assets/28900406/c770dc9d-3ae8-4c34-aa55-3f0f5d4b0a27)
+
+## Redmine plugin
+
+source code: https://github.com/nishidayuya/redmine_ruby_wasm
+
+![image](https://github.com/ruby/ruby.wasm/assets/62389/fcb5eb90-336e-4c94-a0b8-fb115a908e7c)
+
+After click Ruby code on description:
+
+![image](https://github.com/ruby/ruby.wasm/assets/62389/d7a3959d-bd3d-43f7-a309-1019f502666d)
+
+After click Ruby code on comment:
+
+![image](https://github.com/ruby/ruby.wasm/assets/62389/bddac45d-64fa-4429-9dbf-78d9580a61fb)
