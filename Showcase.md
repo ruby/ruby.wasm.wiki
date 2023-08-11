@@ -116,3 +116,11 @@ After click Ruby code on description:
 After click Ruby code on comment:
 
 ![image](https://github.com/ruby/ruby.wasm/assets/62389/bddac45d-64fa-4429-9dbf-78d9580a61fb)
+
+## Kakikata
+
+Application to print out a paper to practice writing Japanese hiragana.
+
+https://ledsun.github.io/kakikata/
+
+![image](https://github.com/ruby/ruby.wasm/assets/1079508/c8dc755e-c6f3-4513-b264-58f81df108db)
