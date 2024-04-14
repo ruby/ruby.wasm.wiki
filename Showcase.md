@@ -132,3 +132,11 @@ https://lnit.github.io/ruby-wasm-pages/engine/
 Jumping game using "mousedown" event.
 
 <img width="739" alt="jumping-game" src="https://github.com/ruby/ruby.wasm/assets/6626484/4026011a-e6c2-4a28-b710-378c3aceb997">
+
+## Synthesizer 
+
+https://lnit.github.io/ruby-wasm-synthesizer/wave/
+
+Audio waveform generation and playback in browser.
+
+https://github.com/ruby/ruby.wasm/assets/6626484/3b4daada-272e-4a33-a23d-5ea0fa9326b9
