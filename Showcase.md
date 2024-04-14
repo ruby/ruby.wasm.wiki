@@ -124,3 +124,11 @@ Application to print out a paper to practice writing Japanese hiragana.
 https://ledsun.github.io/kakikata/
 
 ![image](https://github.com/ruby/ruby.wasm/assets/1079508/c8dc755e-c6f3-4513-b264-58f81df108db)
+
+## Jumping game
+
+https://lnit.github.io/ruby-wasm-pages/engine/
+
+Jumping game using "mousedown" event.
+
+<img width="739" alt="jumping-game" src="https://github.com/ruby/ruby.wasm/assets/6626484/4026011a-e6c2-4a28-b710-378c3aceb997">
