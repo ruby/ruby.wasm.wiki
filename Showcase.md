@@ -127,7 +127,8 @@ https://ledsun.github.io/kakikata/
 
 ## Jumping game
 
-https://lnit.github.io/ruby-wasm-pages/engine/
+- Website: https://lnit.github.io/ruby-wasm-pages/engine/  
+- Source: https://github.com/lnit/ruby-wasm-pages/tree/master/engine
 
 Jumping game using "mousedown" event.
 
@@ -135,7 +136,8 @@ Jumping game using "mousedown" event.
 
 ## Synthesizer 
 
-https://lnit.github.io/ruby-wasm-synthesizer/wave/
+- Website: https://lnit.github.io/ruby-wasm-synthesizer/wave/
+- Source: https://github.com/lnit/ruby-wasm-synthesizer
 
 Audio waveform generation and playback in browser.
 
