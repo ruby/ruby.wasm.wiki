@@ -142,3 +142,9 @@ Jumping game using "mousedown" event.
 Audio waveform generation and playback in browser.
 
 https://github.com/ruby/ruby.wasm/assets/6626484/3b4daada-272e-4a33-a23d-5ea0fa9326b9
+
+## Rabbit on Firefox
+
+https://tmtms.net/rabbit/
+
+![image](https://github.com/user-attachments/assets/00045b3a-ad23-4b4f-8065-a26556218448)
