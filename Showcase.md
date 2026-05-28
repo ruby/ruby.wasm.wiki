@@ -148,3 +148,12 @@ https://github.com/ruby/ruby.wasm/assets/6626484/3b4daada-272e-4a33-a23d-5ea0fa9
 https://tmtms.net/rabbit/
 
 ![image](https://github.com/user-attachments/assets/00045b3a-ad23-4b4f-8065-a26556218448)
+
+## RgGen Web UI
+
+- Website: https://rggen.github.io/rggen-webui/
+- Source: https://github.com/rggen/rggen-webui
+
+Edit CSR specification in browser and run [ReGen](https://github.com/rggen/rggen) to generate the source files.
+
+<img width="1235" height="629" alt="image" src="https://github.com/user-attachments/assets/a0573539-107c-47e0-90f4-be95063c3787" />
