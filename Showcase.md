@@ -156,4 +156,4 @@ https://tmtms.net/rabbit/
 
 Edit CSR specification in browser and run [ReGen](https://github.com/rggen/rggen) to generate the source files.
 
-<img width="1235" height="629" alt="image" src="https://github.com/user-attachments/assets/a0573539-107c-47e0-90f4-be95063c3787" />
+![image](https://github.com/user-attachments/assets/a0573539-107c-47e0-90f4-be95063c3787)
