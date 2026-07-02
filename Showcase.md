@@ -157,3 +157,10 @@ https://tmtms.net/rabbit/
 Edit CSR specification in browser and run [ReGen](https://github.com/rggen/rggen) to generate the source files.
 
 ![image](https://github.com/user-attachments/assets/a0573539-107c-47e0-90f4-be95063c3787)
+
+## Rouge (An interpreter of a simple Scheme-like language)
+
+- Website: https://msakai.github.io/rouge/
+- Source: https://github.com/msakai/rouge
+
+![image](https://github.com/user-attachments/assets/79ab2a9c-980a-4494-b66b-c396be3fc21b)
