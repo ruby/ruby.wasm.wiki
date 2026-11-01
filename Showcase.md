@@ -164,3 +164,12 @@ Edit CSR specification in browser and run [ReGen](https://github.com/rggen/rggen
 - Source: https://github.com/msakai/rouge
 
 ![image](https://github.com/user-attachments/assets/79ab2a9c-980a-4494-b66b-c396be3fc21b)
+
+## Ruby Playground
+
+- Website: https://ruby-play.dev/
+- Source: https://github.com/glassmonkey/ruby-playground
+
+A browser-based Realtime Ruby playground powered by ruby.wasm, with live output, Ruby version switching, shareable code URLs, and an interactive tutorial.
+
+![Ruby Playground with the code editor and output side by side](https://raw.githubusercontent.com/glassmonkey/ruby-playground/main/docs/images/playground.png)
